@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SlimLibrary Support</title>
+<meta name="description" content="Help and contact information for SlimLibrary, a music player for Lyrion Music Server.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav><a href="index.html">SlimLibrary</a></nav>
+
+<h1>SlimLibrary Support</h1>
+<p class="tagline">Browse and play your music library from Lyrion Music Server on iPhone, iPad, Mac and Apple&nbsp;TV.</p>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:slimlibrary@matglo.com">slimlibrary@matglo.com</a> with questions, bug reports or feature requests. Please include your device, its operating system version, and the version of Lyrion Music Server you are running — it makes most problems much faster to identify.</p>
+
+<h2>What you need</h2>
+<ul>
+  <li>A running <a href="https://lyrion.org">Lyrion Music Server</a> on your network.</li>
+  <li>iOS 26, iPadOS 26, macOS 26 or tvOS 26 or later.</li>
+  <li>No server plugin is required — SlimLibrary works with a stock server installation. An <a href="#plugin">optional plugin</a> adds some extras.</li>
+</ul>
+
+<h2>Getting started</h2>
+<p>On first launch SlimLibrary looks for a server on your local network by itself. On iPhone and iPad, iOS will ask for permission to find devices on your local network — this is needed to locate the server, and the app cannot connect without it.</p>
+<p>If no server is found automatically, open <strong>Server Settings</strong> from the screen that appears and enter the address yourself.</p>
+
+<h2>Connecting manually</h2>
+<p>In Server Settings, enter your server's address and ports, then choose <strong>Apply</strong>. The defaults match a standard Lyrion installation:</p>
+<dl>
+  <dt>Host</dt>
+  <dd>The server's name or IP address on your network, for example <code>192.168.1.10</code>.</dd>
+  <dt>Web port</dt>
+  <dd><code>9000</code> — serves the server's web interface and its JSON-RPC API.</dd>
+  <dt>Command line port</dt>
+  <dd><code>9090</code> — used to follow playback status as it changes.</dd>
+  <dt>SlimProto port</dt>
+  <dd><code>3483</code> — used when playing audio on this device itself.</dd>
+</dl>
+<p>If your server requires a username and password, enter those as well. Leave them empty if it does not.</p>
+
+<h2 id="plugin">The SlimLibrary plugin (optional)</h2>
+<p>SlimLibrary works with a stock server. An optional server-side plugin adds functions that Lyrion Music Server does not provide on its own:</p>
+<ul>
+  <li>Additional album images, beyond the single cover the server returns by itself.</li>
+  <li>Album text information held by your server.</li>
+  <li>Enhanced album queries, which the app uses when browsing your library.</li>
+</ul>
+<p>To install it, open <strong>Settings → Plugins</strong> in your server's web interface and go to the <strong>Extension Downloader</strong> settings. Add this address to the list of additional repositories:</p>
+<code class="url">https://raw.githubusercontent.com/louisvanwijk/SlimLibraryPlugin/main/download/repo.xml</code>
+<p>SlimLibrary then appears in the plugin list. Activate it, and restart the server if you are asked to. The plugin's source is on <a href="https://github.com/louisvanwijk/SlimLibraryPlugin">GitHub</a>.</p>
+
+<h2>Troubleshooting</h2>
+
+<dl>
+  <dt>"No Server Found" when the server is running</dt>
+  <dd>Check that this device and the server are on the same network, and that the server's web interface loads in a browser at <code>http://your-server:9000</code>. On iPhone and iPad, confirm local network access is allowed under Settings → SlimLibrary → Local Network. Then try entering the address by hand in Server Settings.</dd>
+
+  <dt>It connected before and now cannot find the server</dt>
+  <dd>The server's IP address may have changed, which is common after a router restart. Enter the new address in Server Settings, or give the server a fixed address on your network.</dd>
+
+  <dt>Connecting from outside my home</dt>
+  <dd>SlimLibrary is designed for use on the same network as your server. Reaching a server across the internet needs a secure connection — a VPN back to your home network is the approach we would suggest, and it keeps your server credentials from travelling unencrypted.</dd>
+
+  <dt>Album artwork is missing</dt>
+  <dd>Artwork comes from your server, not from SlimLibrary. If it is missing in the server's own web interface, it will be missing here too.</dd>
+
+  <dt>No players listed, or audio will not start</dt>
+  <dd>Confirm the player appears in your server's web interface. SlimLibrary controls the same players the server knows about, and can also play on this device directly.</dd>
+</dl>
+
+<h2>Privacy</h2>
+<p>SlimLibrary collects nothing about you. See the <a href="privacy.html">privacy policy</a> for the detail.</p>
+
+<footer>
+<p>SlimLibrary is an independent app and is not affiliated with, endorsed by, or sponsored by the Lyrion Music Server project, Logitech, or any music service reachable through your server. Lyrion Music Server is the work of its own authors.</p>
+</footer>
+
+</body>
+</html>
