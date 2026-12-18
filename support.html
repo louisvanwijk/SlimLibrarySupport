@@ -43,15 +43,22 @@
 <p>If your server requires a username and password, enter those as well. Leave them empty if it does not.</p>
 
 <h2 id="plugin">The SlimLibrary plugin (optional)</h2>
-<p>SlimLibrary works with a stock server. An optional server-side plugin adds functions that Lyrion Music Server does not provide on its own:</p>
+<p>SlimLibrary works with a stock server. This free plugin runs on your server and adds functions that Lyrion Music Server does not provide on its own:</p>
 <ul>
-  <li>Additional album images, beyond the single cover the server returns by itself.</li>
-  <li>Album text information held by your server.</li>
-  <li>Enhanced album queries, which the app uses when browsing your library.</li>
+  <li>Filter albums by several artists or several years at once.</li>
+  <li>Sort albums by the date they were added.</li>
+  <li>See booklets and other images stored with an album, beyond the single cover the server returns by itself.</li>
+  <li>Read text files stored with an album.</li>
 </ul>
-<p>To install it, open <strong>Settings → Plugins</strong> in your server's web interface and go to the <strong>Extension Downloader</strong> settings. Add this address to the list of additional repositories:</p>
-<code class="url">https://raw.githubusercontent.com/louisvanwijk/SlimLibraryPlugin/main/download/repo.xml</code>
-<p>SlimLibrary then appears in the plugin list. Activate it, and restart the server if you are asked to. The plugin's source is on <a href="https://github.com/louisvanwijk/SlimLibraryPlugin">GitHub</a>.</p>
+<p>To install it:</p>
+<ol>
+  <li>Open your server's web interface in a browser, usually at <code>http://your-server:9000</code>, and go to <strong>Settings → Manage Plugins</strong>. On older servers the page is called <strong>Plugins</strong>.</li>
+  <li>At the bottom of the page, under <strong>Additional Repositories</strong>, add this address and choose <strong>Apply</strong>:
+    <code class="url">https://raw.githubusercontent.com/louisvanwijk/SlimLibraryPlugin/main/download/repo.xml</code></li>
+  <li>Find <strong>SlimLibrary Plugin</strong> in the plugin list, select it, and choose <strong>Apply</strong> again.</li>
+  <li>Restart the server when it asks you to.</li>
+</ol>
+<p>Then go back to SlimLibrary. <strong>Server Settings</strong> shows the plugin's version once the app has found it. The plugin's source is on <a href="https://github.com/louisvanwijk/SlimLibraryPlugin">GitHub</a>.</p>
 
 <h2>Troubleshooting</h2>
 
